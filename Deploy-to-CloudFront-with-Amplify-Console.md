@@ -1,0 +1,1 @@
+Now that its running let's deploy it to "production" on AWS [Cloudfront](https://aws.amazon.com/cloudfront/) using [Amplify Console](https://aws.amazon.com/amplify/console/)
